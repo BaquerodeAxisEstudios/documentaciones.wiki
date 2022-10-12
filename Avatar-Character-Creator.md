@@ -1,4 +1,8 @@
 ## tools unity
+
+> Antes de usar estos elementos debes nombrar con anterioridad las partes-objetos que deseas asignar automaticamente, ya sea en el programa que hiciste el modelo o aqui en unity
+
+
 con esta seccion de codigo se nos facilitará asignar los elementos Skins (trajes pantalones y demas) a la seleccion de vestimenta y demas del avatar.
 
 ![image](https://user-images.githubusercontent.com/65679298/195462039-5e21eed2-2483-4249-889e-ad171d189718.png)
